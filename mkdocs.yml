@@ -1,10 +1,9 @@
 site_name: EpochStages Wiki
 site_description: Stage-gated progression for NeoForge — KubeJS & datapack reference
 
-# === After you create the GitHub repo, replace YOURNAME below (and the repo name if you rename it) ===
-site_url: https://YOURNAME.github.io/epochstages-wiki/
-repo_url: https://github.com/YOURNAME/epochstages-wiki
-repo_name: YOURNAME/epochstages-wiki
+site_url: https://yoofecz.github.io/epochstages-wiki/
+repo_url: https://github.com/yoofecz/epochstages-wiki
+repo_name: yoofecz/epochstages-wiki
 edit_uri: edit/main/docs/
 
 theme:
