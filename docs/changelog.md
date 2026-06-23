@@ -4,17 +4,25 @@ All notable changes to **EpochStages**, newest first.
 
 ---
 
+## 1.3.0
+
+### Changed
+- **Locked ores can no longer be mined at all** until you unlock their stage. Breaking one is now
+  blocked outright (with an on-screen message) rather than mining it for a substitute drop — far more
+  reliable than the 1.2.0 loot-only approach. (Explosions / non-player breaks still fall back to the
+  substitute drop.)
+
+---
+
 ## 1.2.0
 
 ### Changed
-- **Ore gating is now loot-based.** Locked ores stay **visible** in the world but drop their substitute
-  (e.g. coal) when mined, until you unlock the stage that owns them — instead of physically rewriting
-  every ore in the world to coal.
+- **Ore gating moved away from the in-world swap.** Locked ores stay visible in the world instead of
+  being physically rewritten to coal — which flooded the server and caused freezes / rubber-banding
+  while exploring. Any ores a previous build had already rewritten are automatically restored.
 
 ### Fixed
 - **Severe lag, rubber-banding and delayed drops while exploring** with a broad "hide every ore" rule.
-  The old in-world ore rewrite flooded the server with block updates; the loot-based approach removes
-  that entirely. Any ores a previous build had already rewritten are automatically restored.
 
 ---
 
@@ -41,7 +49,6 @@ Initial release.
 
 ### Fixed
 - **Editor → Mods tab** shows every mod assigned to a stage, and removes them one at a time.
-- **The FTB Chunks world map is gated** even though it opens through a wrapper screen that slips past a
-  plain class-name check.
+- **The FTB Chunks world map is gated** even though it opens through a wrapper screen.
 - **Ore gating is load-order independent and coal-safe** — specific ore rules always beat broad
   `*:*_ore` catch-alls, and coal ore is never substituted.
