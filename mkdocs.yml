@@ -58,3 +58,4 @@ plugins:
 nav:
   - Home: index.md
   - KubeJS & Datapacks: kubejs.md
+  - Templates: templates.md
